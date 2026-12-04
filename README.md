@@ -3,7 +3,7 @@ A collection of Gammapy presentations given a conferences, including posters and
 
 | Conference | Topics and Material                                                                                    | Contributors          |
 |------------|--------------------------------------------------------------------------------------------------------|-----------------------|
-| Stardust 2026, Panel discussion | Upper limits and what we throw away - [Link](https://docs.google.com/presentation/d/17d0wJdOYo7QHQaykQcoeWEB7xWL9AwmmKsXkhct6Vj4/edit?usp=sharing) | A. Sinha et al.|
+| Stardust 2026, Panel discussion | Upper limits and what we throw away - [Slides](https://docs.google.com/presentation/d/17d0wJdOYo7QHQaykQcoeWEB7xWL9AwmmKsXkhct6Vj4/edit?usp=sharing) | A. Sinha et al.|
 | Gamma26 | Gammapy: open source tools for gamma-ray astronomy and beyond - [Slides](https://github.com/user-attachments/files/33708779/Terrier.gamma.2026.pdf) | R. Terrier et al. |
 | MuMeNTA 2026 | Gammapy: current status and future plans - [abstract](https://conferences.uoa.gr/event/108/contributions/1237/) - [slides](https://conferences.uoa.gr/event/108/contributions/1237/attachments/384/1596/MuMeNTA2026.pdf) | A. Sinha et al. |
 | MuMeNTA 2026 |  From Photons to Neutrinos: Advancing Multi-Messenger Blazar Modeling with Gammapy - [slides](https://conferences.uoa.gr/event/108/contributions/1230/attachments/380/1590/MuMeNTA2026_Heckmann.pdf)  | L. Heckmann et al. |
